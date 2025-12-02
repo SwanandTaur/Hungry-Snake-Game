@@ -1,86 +1,63 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Hungry Snake</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <main>
-        <section>
-                <div class="titles">
-                 <div class="title">
-                    <h3>High Score : 
-                        <span id="highScore">0</span>
-                    </h3>
-                 </div>
-                 <div class="title">
-                    <h3>Score : 
-                        <span id="score">0</span>
-                    </h3>
-                 </div>
-                 <div class="title">
-                    <h3>Time : 
-                        <span id="time">00 : 00</span>
-                    </h3>
-                 </div>
-                </div>
-            <div class="board">
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
-                <div class="block"></div>
+      <section>
+        <div class="titles">
+          <div class="title">
+            <h3>
+              High Score :
+              <span id="highScore">0</span>
+            </h3>
+          </div>
+          <div class="title">
+            <h3>
+              Score :
+              <span id="score">0</span>
+            </h3>
+          </div>
+          <div class="title">
+            <h3>
+              <span id="time">00 : 00</span>
+            </h3>
+          </div>
+        </div>
+        <div class="board">
+        </div>
+        <div class="dirBtns">
+          <div class="btns">
+            <i id="left" class="ri-arrow-left-line"></i>
+            <div class="vertical">
+              <i id="up" class="ri-arrow-up-line"></i>
+              <i id="down" class="ri-arrow-down-line"></i>
             </div>
-        </section>
+            <i id="right" class="ri-arrow-right-line"></i>
+          </div>
+        </div>
+        <div class="overPage">
+          <div class="startGame">
+            <p>Let's start <span>Hungry Snake Game</span></p>
+            <button class="startBtn btn">Start Game</button>
+          </div>
+          <div class="gameOver">
+            <h2>Well Played</h2>
+            <p>Game Over!</p>
+            <div class="restartBtn btn">Restart Game</div>
+          </div>
+        </div>
+        <footer>@swagcode 2025</footer>
+      </section>
     </main>
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
